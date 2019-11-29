@@ -33,7 +33,7 @@ The paramName and param2Name here are the variables/parameters to call the contr
 * Any of the above types with postfix **?** (except for the Array types): said type or undefined, to add optional properties. Not available for contracts of validanaVersion 1.
 
 ## Code/init:
-The code/init should be javascript code to be executed when calling/creating the contract. The exact version of javascript depends on the node.js version that the processor runs, which is at least 7.6. See [node.green](https://node.green/) for the exact functions that are available for each version. It is recommended to not use the latest version functions as to not force all nodes to the latest version.
+The code/init should be javascript code to be executed when calling/creating the contract. The exact version of javascript depends on the node.js version that the processor runs, which is at least 7.6. See [node.green](https://node.green/) for the exact functions that are available for each version. It is recommended to not use the latest version functions as to not force all nodes to the latest version. Optionally code can return a string as a result.
 
 Aside from that there are a few extra (global) functions/variables available when executing smart contracts:
 * (code only) payload: object: An object with the format defined by the contract template.
