@@ -32,32 +32,6 @@ The paramName and param2Name here are the variables/parameters to call the contr
 * Any of the above types with postfix **Array** (capital sensitive): An array of said type.
 * Any of the above types with postfix **?** (except for the Array types): said type or undefined, to add optional properties. Not available for contracts of validanaVersion 1.
 
-### Template for creating a new contract:
-The following template is used for creating new contracts:
-```
-{
-	"type":{"type":"string","desc":"The name of the contract.","name":"Name"},
-	"version":{"type":"string","desc":"The version of the contract.","name":"Version"},
-	"description":{"type":"string","desc":"A description of the contract.","name":"Description"},
-	"template":{"type":"json","desc":"The template the contract should follow.","name":"Template"},
-	"init":{"type":"base64","desc":"The code to be executed when the contract is created.","name":"Init"},
-	"code":{"type":"base64","desc":"The code to be executed when a transaction uses this smart contract.","name":"Code"},
-	"validanaVersion":{"type":"uint?","desc":"The version of Validana for which this contract is created.","name":"Validana Version"}
-}
-```
-This results in having to call the contract with (for example): 
-```
-{
-	"type": "mycontract",
-	"version": "1.0",
-	"description": "This is my contract",
-	"template": {},
-	"init": "abcd1234",
-	"code": "abcd1234",
-	"validanaVersion": 2
-}
-```
-
 ## Code/init:
 The code/init should be javascript code to be executed when calling/creating the contract. The exact version of javascript depends on the node.js version that the processor runs, which is at least 7.6. See [node.green](https://node.green/) for the exact functions that are available for each version. It is recommended to not use the latest version functions as to not force all nodes to the latest version.
 
