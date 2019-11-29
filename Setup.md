@@ -1,5 +1,5 @@
 ## Setup:
-* See also: [System requirements](System_requirements)
+* See also: [System requirements](System-requirements)
 * You need to provide the SIGNPREFIX, public key, host, PROCESSORPORT (default 56789), whether you use TLS or not and the used ENCRYPTIONKEY (if any) to all nodes that want to join. So make note of those values.
 
 ### Setup processor, database and node using docker-compose:
