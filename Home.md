@@ -4,12 +4,12 @@ The processor is reusable in the sense that any specific needs can be changed us
 
 Shortcuts:
 * [Setup, Start & Shutdown](Setup)
-  * [System Requirements](System_Requirements)
+  * [System Requirements](System-Requirements)
   * [Example config file](Config)
 * [Writing Smart Contracts](Writing-Smart-Contracts)
   * [Managing Smart Contracts](Managing-Smart-Contracts)
   * [Executing Smart Contracts](Executing-Smart-Contracts)
-* [Security concerns](Security_concerns)
+* [Security concerns](Security-concerns)
 * [Backup & Restore](Backup)
 * [Design](https://www.draw.io/?chrome=0#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FCoinversable%2Fvalidana-processor%2Fmaster%2FDesign.xml)
   * [Process Block Flowchart](https://www.draw.io/?chrome=0#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FCoinversable%2Fvalidana-processor%2Fmaster%2FFlowchart.xml)
