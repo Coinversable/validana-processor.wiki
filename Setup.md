@@ -2,7 +2,7 @@
 * See also: [System requirements](System-requirements)
 * You need to provide the SIGNPREFIX, public key, host, PROCESSORPORT (default 56789), whether you use TLS or not and the used ENCRYPTIONKEY (if any) to all nodes that want to join. So make note of those values.
 
-### Setup processor, database and node using docker-compose:
+### Setup processor, database, server and node using docker-compose:
 * Download and install docker ([Windows](https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe), [Mac](https://download.docker.com/mac/stable/Docker.dmg), [Linux](https://docs.docker.com/install/#supported-platforms), you can ignore the popup asking you to create an account).
 * Download the [docker-compose.yml](https://raw.githubusercontent.com/Coinversable/validana-processor/master/docker-compose.yml) file.
 * In case you want to target specific versions, rather then latest, modify the context for all services.
