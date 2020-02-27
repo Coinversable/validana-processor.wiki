@@ -50,4 +50,3 @@
 
 ### Shutdown processor standalone:
 * Send a SIGINT for a graceful shutdown, send a SIGTERM for an attempted graceful shutdown, but a hard shutdown after 10 seconds, send a SIGKILL for an immediate shutdown.
-  * If the shutdown was not graceful it may be in the middle of processing a block, which won't be finished processing till it is started again.
