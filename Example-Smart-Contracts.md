@@ -109,7 +109,7 @@ const objectToTransfer = await query("SELECT owner, description FROM objects WHE
 if (objectToTransfer.rows.length === 0 || objectToTransfer.rows[0].owner !== from) {
     return reject("Object with id does not exist or user is now owner of the object.");
 }
-if (objectToTransfer.rows[0].description.toLowerCase().contains("chair")) {
+if (objectToTransfer.rows[0].description.toLowerCase().includes("chair")) {
     const ownsChair = await query("SELECT count(*) FROM objects WHERE owner = $1 AND "+
         "description ILIKE '%chair%';", [payload.receiver]);
     if (ownsChair.rows[0].count > 0) {
