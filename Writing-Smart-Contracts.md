@@ -67,6 +67,22 @@ There are also various javascript functions that are NOT available, mainly to en
   * Sequences/serial as well, due to non-deterministic gaps they create.
 * Global properties of RegExp, Function.toString(), Buffer.allocUnsafe, modifying global objects.
 * Anything not allowed by "use strict", except for Validana version 1 contracts.
+### Typescript
+If you are using typescript you can for example use this template when writing the smart contract:
+```
+function code(from: string, processor: string, transactionId: string, block: number, previousBlockHash: string,
+	previousBlockTimestamp: number, currentBlockTimestamp: number, sha1: (data: string | Buffer) => Buffer,
+	sha256: (data: string | Buffer) => Buffer, sha512: (data: string | Buffer) => Buffer,
+	md5: (data: string | Buffer) => Buffer, ripemd160: (data: string | Buffer) => Buffer,
+	isValidAddress: (addr: string | Buffer) => boolean, addressAsString: (addr: string | Buffer) => string,
+	addressAsBuffer: (addr: string | Buffer) => Buffer, reject: (reason: string) => void,
+	query: (str: string, params: any[]) => Promise<{ rowCount: number | null, rows: any[] }>,
+	setTimeout: () => never, setInterval: () => never, clearInterval: () => never, clearTimeout: () => never, 
+	payload: any) {
+
+	//Code goes here.
+}
+```
 
 ## See also
 * [Example Smart Contracts](Example-Smart-Contracts)
