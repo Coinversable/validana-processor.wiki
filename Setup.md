@@ -8,7 +8,6 @@
 * In case you want to target specific versions, rather then latest, modify the context for all services.
 * Fill in the variables in the docker-compose file. You can also modify any other [settings](Config).
   * When generating the private key make note of the public key to provide to nodes. Should you forget it pass it as first argument to the create command or paste it in the 'private key' field at https://coinversable.github.io/validana-client/key.html
-  * If you are running a test environment you properly want to add VSERVER_CACHING: 'false' to services.server.environment.
 * Run `docker-compose build`.
 
 ### Setup processor using docker:
