@@ -67,3 +67,6 @@ There are also various javascript functions that are NOT available, mainly to en
   * Sequences/serial as well, due to non-deterministic gaps they create.
 * Global properties of RegExp, Function.toString(), Buffer.allocUnsafe, modifying global objects.
 * Anything not allowed by "use strict", except for Validana version 1 contracts.
+
+## See also
+* [Example Smart Contracts](Example-Smart-Contracts)
