@@ -7,6 +7,7 @@ Shortcuts:
   * [System Requirements](System-Requirements)
   * [Example config file](Config)
 * [Writing Smart Contracts](Writing-Smart-Contracts)
+  * [Example Smart Contracts](Example-Smart-Contracts)
   * [Managing Smart Contracts](Managing-Smart-Contracts)
   * [Executing Smart Contracts](Executing-Smart-Contracts)
 * [Security concerns](Security-concerns)
