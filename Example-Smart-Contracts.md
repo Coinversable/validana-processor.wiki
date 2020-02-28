@@ -125,3 +125,6 @@ return "Success";
 ```
 
 Go ahead and create this new contract. Now as a final step execute the contract 'Delete Contract' and fill in 'Transfer Object 1.0', which will automatically be replaced with the hash of the contract.
+
+## See also
+* [Writing Smart Contracts](Writing-Smart-Contracts)
